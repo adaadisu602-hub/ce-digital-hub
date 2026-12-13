@@ -12,7 +12,7 @@ A modern, dynamic web-based portal designed to support the academic and administ
 
 ---
 
-## 📌 Project Overview
+##  Project Overview
 
 The Computer Engineering Department Portal is a PHP-based web application developed to improve communication, information sharing, and digital access within the department.
 
@@ -20,7 +20,7 @@ It provides a public-facing website alongside role-based dashboards for differen
 
 The application focuses on a modern user interface, responsive design, secure authentication, and convenient access to department resources.
 
-## ✨ Key Features
+##  Key Features
 
 ### 1. Public Department Website
 - Modern landing page and department introduction.
@@ -68,7 +68,7 @@ Access to dashboard features depends on the assigned user role and permissions.
 
 ---
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 | Technology | Purpose |
 |---|---|
@@ -85,7 +85,7 @@ Access to dashboard features depends on the assigned user role and permissions.
 
 ---
 
-## 📂 Project Structure
+##  Project Structure
 
 ```text
 ce-digital-hub/
@@ -143,7 +143,7 @@ ce-digital-hub/
 
 ---
 
-## ⚙️ Installation and Local Setup
+##  Installation and Local Setup
 
 ### Prerequisites
 
@@ -248,7 +248,7 @@ The application is deployed and accessible online.
 
 ---
 
-## 🚀 Future Improvements
+##  Future Improvements
 
 Potential future enhancements include:
 
@@ -263,13 +263,13 @@ Potential future enhancements include:
 
 ---
 
-## 👨‍💻 Development
+##  Development
 
 This project was developed as a Computer Engineering Department digital platform using PHP, MySQL, and modern frontend technologies.
 
 The goal is to provide a centralized, accessible, and user-friendly digital environment for department information and academic activities.
 
-## 📄 License
+##  License
 
 This project is intended for educational and departmental use. Reuse, modification, and distribution should follow the permissions granted by the project owner and the department.
 
