@@ -1,126 +1,281 @@
 # Computer Engineering Department Portal
 
-A dynamic, modern web application for the Computer Engineering Department — built with Plain PHP/PDO MySQL, styled with Tailwind CSS (dark mode), Bootstrap Icons, GSAP animations, and Chart.js.
+A modern, dynamic web-based portal designed to support the academic and administrative activities of the Computer Engineering Department. The system provides a centralized platform for students, faculty members, and administrators to access department information and manage academic activities.
+
+<p align="center">
+  <a href="https://adatech.freedev.app">
+    <strong>🌐 Visit Live Website</strong>
+  </a>
+</p>
+
+**Live Website:** https://adatech.freedev.app
 
 ---
 
-## ✨ Features (v2 — Latest)
+## 📌 Project Overview
 
-### Part 1 — System-Wide Dark / Light Mode
-- Sun/moon icon toggle on landing page navbar and all dashboard topbars
-- Smooth 300ms transition on all backgrounds/colors; icon rotates/animates on toggle
-- Persisted in `localStorage` — survives page loads and navigation between pages
-- Anti-FOUC inline script in `<head>` applies the class before first paint
-- Tailwind `darkMode: 'class'` configured; all components have `dark:` variants
-- Chart.js charts update gridlines, tick colors, and legend colors on theme change
+The Computer Engineering Department Portal is a PHP-based web application developed to improve communication, information sharing, and digital access within the department.
 
-### Part 2 — Luxury Dashboard Redesign
-- **Stat cards** — glass-textured gradient cards, soft color glow shadows, icon badges, GSAP stagger entrance + count-up number animation
-- **Sidebar** — desktop collapse/expand to icon-only mode (persisted), tooltips on hover when collapsed, active-item left-border indicator, animated on load
-- **Topbar** — notification bell with real activity-log dropdown, functional search bar, profile dropdown with user details
-- **Charts** — all updated with dark-mode-aware colors via `theme-changed` event listener
-- **Tables** — sticky headers, zebra striping, row hover highlight, empty states with icon+message
-- **Buttons** — scale/glow hover effects throughout
-- **GSAP** — stat cards, chart cards, and page titles animate on dashboard load
+It provides a public-facing website alongside role-based dashboards for different portal users.
 
-### Part 3 — Auth as Modal Over Landing Page
-- "Portal Login" navbar button and "Access Portal" hero CTA open a centered glass-morphic modal over the landing page
-- Modal supports 3 panels: **Sign In**, **Create Account**, **Forgot Password** — smooth cross-fade transitions, no page reload
-- AJAX-driven (fetch API) — login redirects to correct dashboard on success; register auto-logs-in
-- Forgot password: generates a secure token in `password_resets` table (1hr expiry); shows dev reset link on-screen (PHPMailer comment left where real email sending goes)
-- Standalone `login.php`, `reset-password.php` still exist as direct-link fallbacks
-- Modal is responsive: full-screen on mobile, centered card on desktop
-- Password strength indicator, confirm-password match feedback, shake animation on errors
-- ESC key and backdrop click close the modal
+The application focuses on a modern user interface, responsive design, secure authentication, and convenient access to department resources.
+
+## ✨ Key Features
+
+### 1. Public Department Website
+- Modern landing page and department introduction.
+- About the department and its academic programs.
+- Faculty and staff information.
+- Department gallery and image resources.
+- Contact information and contact form.
+- Program details and academic information.
+- Responsive navigation and page layouts.
+
+### 2. Authentication and User Management
+- User login and logout functionality.
+- Account registration where enabled.
+- Session-based authentication.
+- Role-based access control.
+- Protected dashboard pages.
+- Access-denied and error pages.
+
+### 3. Role-Based Dashboards
+
+The portal provides separate dashboard areas for different user roles:
+
+- **Administrator:** Department-level system administration and management.
+- **Faculty:** Faculty-related portal access and functionality.
+- **Student:** Student-facing portal access and functionality.
+
+Access to dashboard features depends on the assigned user role and permissions.
+
+### 4. Modern Dashboard Interface
+- Dark and light theme support.
+- Responsive dashboard layouts.
+- Sidebar navigation.
+- Dashboard topbar and header components.
+- Statistics and information cards.
+- Interactive charts where implemented.
+- Smooth animations and interface transitions.
+- Consistent design across dashboard pages.
+
+### 5. User Experience
+- Responsive desktop and mobile layouts.
+- Modern visual design.
+- Interactive navigation elements.
+- User-friendly forms and feedback.
+- Custom error and access-denied pages.
 
 ---
 
-## 📂 Project Folder Structure
+## 🛠️ Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| PHP | Backend development and application logic |
+| MySQL | Relational database management |
+| PDO | Database connectivity and prepared statements |
+| HTML5 | Web page structure |
+| CSS3 | Styling and responsive layouts |
+| JavaScript | Client-side functionality |
+| Tailwind CSS | Utility-based interface styling |
+| Bootstrap Icons | Interface icons |
+| GSAP | Animations and transitions |
+| Chart.js | Data visualization |
+
+---
+
+## 📂 Project Structure
 
 ```text
-ce-department-website/
+ce-digital-hub/
+│
 ├── api/
-│   ├── auth-action.php   # AJAX endpoint: login, register, forgot_password
-│   └── submit-contact.php
+│   ├── Authentication endpoints
+│   └── Contact form endpoints
+│
 ├── config/
 │   ├── config.php
-│   └── config.example.php
+│   └── Database configuration
+│
 ├── dashboard/
-│   ├── admin/            # Admin Control Center
-│   ├── faculty/          # Faculty portal
-│   ├── student/          # Student portal
-│   └── change-password.php
+│   ├── admin/
+│   ├── faculty/
+│   └── student/
+│
 ├── database/
-│   ├── schema.sql        # Full DB schema incl. password_resets table
-│   └── seed.sql
+│   └── Database scripts and documentation
+│
 ├── includes/
-│   ├── auth.php          # RBAC + session management
-│   ├── dashboard-header.php  # Full dark-mode-aware dashboard shell
-│   ├── dashboard-footer.php  # GSAP animations + global scripts
-│   ├── sidebar.php       # Collapsible sidebar with tooltips
-│   ├── topbar.php        # Notifications + search + theme toggle
-│   ├── header.php        # Landing page header + auth modal
-│   └── footer.php
+│   ├── dashboard-header.php
+│   ├── db.php
+│   ├── footer.php
+│   ├── header.php
+│   ├── sidebar.php
+│   └── topbar.php
+│
 ├── public/
-│   ├── index.php         # Landing page (modal-driven auth)
-│   ├── login.php         # Standalone login/register/forgot
-│   ├── reset-password.php # Token-validated password reset
-│   └── assets/css/style.css
-└── uploads/
+│   ├── assets/
+│   │   ├── css/
+│   │   ├── images/
+│   │   └── js/
+│   │
+│   ├── 404.php
+│   ├── 500.php
+│   ├── about.php
+│   ├── access-denied.php
+│   ├── contact.php
+│   ├── faculty.php
+│   ├── gallery.php
+│   ├── index.php
+│   ├── login.php
+│   ├── logout.php
+│   ├── program-detail.php
+│   └── programs.php
+│
+├── .gitignore
+├── .htaccess
+├── README.md
+└── index.php
 ```
 
+*Note: This structure describes the main application components. Some configuration, temporary, upload, and database files are intentionally excluded from the public Git repository.*
+
 ---
 
-## 🛠️ Installation & Setup Instructions
+## ⚙️ Installation and Local Setup
 
 ### Prerequisites
-- **XAMPP** or **WAMP** (Apache, MySQL 8, PHP 8+) installed locally.
 
-### Step 1: Clone and Configure Database
-1. Launch **phpMyAdmin** or your preferred MySQL manager.
-2. Create a new database named `ce_department`:
-   ```sql
-   CREATE DATABASE ce_department CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
-   ```
-3. Import the schema script located at `database/schema.sql`.
-4. Import the initial seed dataset located at `database/seed.sql`.
+Install the following software:
 
-### Step 2: Establish configuration credentials
-1. Navigate to the `config/` directory.
-2. Copy `config.example.php` and rename the copy to `config.php`:
-   ```bash
-   cp config/config.example.php config/config.php
-   ```
-3. Open `config.php` and update the connection details matching your local environment database credentials:
-   ```php
-   define('DB_HOST', 'localhost');
-   define('DB_PORT', '3306');
-   define('DB_USER', 'root');
-   define('DB_PASS', 'YOUR_SQL_PASSWORD');
-   define('DB_NAME', 'ce_department');
-   ```
+- PHP 8.0 or later.
+- MySQL 8.0 or compatible version.
+- Apache web server.
+- XAMPP, WAMP, or an equivalent local development environment.
+- Git.
 
-### Step 3: Run local Apache Server
-1. Move the `ce-department-website` directory to your local web root (e.g., `C:/xampp/htdocs/`).
-2. Open your web browser and load `http://localhost/ce-department-website/public/index.php`.
+### Step 1: Clone the Repository
+
+```bash
+git clone https://github.com/adaadisu602-hub/ce-digital-hub.git
+```
+
+Navigate into the project:
+
+```bash
+cd ce-digital-hub
+```
+
+### Step 2: Configure the Database
+
+1. Start Apache and MySQL through XAMPP.
+2. Open phpMyAdmin.
+3. Create a database named:
+
+```sql
+CREATE DATABASE ce_department
+CHARACTER SET utf8mb4
+COLLATE utf8mb4_unicode_ci;
+```
+
+4. Obtain the project's database export from the project administrator or a trusted backup.
+5. Import the SQL database into `ce_department`.
+
+**Important:** The database export is not included in the public repository. Do not commit production database backups or real user data to GitHub.
+
+### Step 3: Configure Database Credentials
+
+Create your local database configuration file using the project's expected configuration format.
+
+Example database connection settings:
+
+```php
+define('DB_HOST', 'localhost');
+define('DB_PORT', '3306');
+define('DB_USER', 'root');
+define('DB_PASS', '');
+define('DB_NAME', 'ce_department');
+```
+
+Use the actual configuration format expected by the application and replace the example credentials with your local database credentials.
+
+Do not upload passwords, API keys, or production credentials to GitHub.
+
+### Step 4: Run the Application
+
+Place the project inside your XAMPP web directory:
+
+```text
+C:\xampp\htdocs\ce-digital-hub\
+```
+
+Start Apache and MySQL.
+
+Open the application:
+
+```text
+http://localhost/ce-digital-hub/
+```
+
+If your local Apache configuration uses a different document root or URL, adjust the address accordingly.
 
 ---
 
-## 🔑 Default Portal Login Credentials
+## 🔐 Security Considerations
 
-To test the role-based dashboard control panels, sign in using the following seeded accounts at `public/login.php`:
+The application uses security-oriented implementation practices, including:
 
-| Role | Username | Password |
-|---|---|---|
-| **System Administrator** | `admin1@ce.edu` | `password` |
-| **Faculty Instructor** | `faculty1@ce.edu` | `password` |
-| **Enrolled Student** | `student1@ce.edu` | `password` |
+- **PDO Prepared Statements:** Used for parameterized database queries to help prevent SQL injection.
+- **Password Hashing:** Passwords should be stored using secure password hashing rather than plaintext.
+- **Session Management:** Authentication sessions are used to control access to protected pages.
+- **Role-Based Access Control:** Dashboard access is restricted according to user roles.
+- **Upload Protection:** File upload validation and restrictions should be applied to uploaded content.
+- **Protected Configuration:** Database credentials and environment-specific configuration files are excluded from version control.
+- **Error Handling:** Dedicated error pages provide more consistent user-facing error responses.
+
+Security settings should be reviewed and tested before production deployment.
 
 ---
 
-## 🛡️ Security Features Deployed
-- **SQL Injection Prevention**: 100% of all user input parameters are bound using PDO prepared statements.
-- **Password Protection**: Plaintext passwords are NEVER stored; all secrets utilize standard BCrypt hashing algorithms.
-- **Upload Protections**: Strict MIME whitelisting, file size caps, and filename randomization prevent server naming collisions.
-- **Remote Code Execution Block**: `.htaccess` files inside the `uploads/` directory block the execution of PHP scripts and shell codes.
-- **Session Defenses**: Session cookie parameters set to HTTP-only to thwart cross-site scripting (XSS) tokens leakage, session IDs regenerate upon login, and automatic inactivity timeouts expire after 15 minutes of idle time.
+## 🌍 Live Deployment
+
+The application is deployed and accessible online.
+
+**Live Website:** https://adatech.freedev.app
+
+**Source Code:** https://github.com/adaadisu602-hub/ce-digital-hub
+
+---
+
+## 🚀 Future Improvements
+
+Potential future enhancements include:
+
+- Advanced student and faculty management.
+- Academic announcements and notifications.
+- Course and learning resource management.
+- Improved reporting and analytics.
+- Email notification integration.
+- Enhanced account recovery.
+- Additional security monitoring.
+- Improved accessibility and mobile experience.
+
+---
+
+## 👨‍💻 Development
+
+This project was developed as a Computer Engineering Department digital platform using PHP, MySQL, and modern frontend technologies.
+
+The goal is to provide a centralized, accessible, and user-friendly digital environment for department information and academic activities.
+
+## 📄 License
+
+This project is intended for educational and departmental use. Reuse, modification, and distribution should follow the permissions granted by the project owner and the department.
+
+---
+
+<p align="center">
+  <strong>Computer Engineering Department Portal</strong><br>
+  Building a more connected digital academic environment.
+</p>
