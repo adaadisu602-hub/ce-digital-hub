@@ -222,7 +222,7 @@ If your local Apache configuration uses a different document root or URL, adjust
 
 ---
 
-## 🔐 Security Considerations
+##  Security Considerations
 
 The application uses security-oriented implementation practices, including:
 
