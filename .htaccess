@@ -1,0 +1,28 @@
+# ── Security Headers ────────────────────────────────────────────────────
+<IfModule mod_headers.c>
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set X-Frame-Options "SAMEORIGIN"
+    Header always set X-XSS-Protection "1; mode=block"
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+    Header always unset X-Powered-By
+    Header always unset Server
+</IfModule>
+
+# ── Hide server info ─────────────────────────────────────────────────────
+ServerSignature Off
+
+# ── Prevent directory listing ────────────────────────────────────────────
+Options -Indexes
+
+# ── Block direct access to sensitive files ───────────────────────────────
+<FilesMatch "\.(sql|log|env|ini|sh|bak|swp|git)$">
+    Order Allow,Deny
+    Deny from all
+</FilesMatch>
+
+# ── Block access to database and config folders ──────────────────────────
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^database/ - [F,L]
+    RewriteRule ^config/   - [F,L]
+</IfModule>

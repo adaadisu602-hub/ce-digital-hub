@@ -1,0 +1,19 @@
+# Database configuration
+config/config.php
+
+# User uploads
+uploads/
+
+# Local env files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+scratch/
+database/ce_department_deploy.sql
