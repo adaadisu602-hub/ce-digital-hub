@@ -279,3 +279,64 @@ This project is intended for educational and departmental use. Reuse, modificati
   <strong>Computer Engineering Department Portal</strong><br>
   Building a more connected digital academic environment.
 </p>
+
+
+
+
+It's Hero page Views 
+
+
+<img width="1366" height="620" alt="{C249A9CE-85D4-4CA4-ABAD-7DA2DDAAB28A}" src="https://github.com/user-attachments/assets/96bf1bd3-9cf6-4130-b8b3-6f8a5ba5949d" />
+
+
+It's  About Page View
+
+
+<img width="1358" height="593" alt="{438179D8-296A-432A-BC48-44775542B123}" src="https://github.com/user-attachments/assets/88f57b42-5f32-424a-ad0a-89ed1c75bafc" />
+
+
+Here Is  Login Page 
+
+
+<img width="1330" height="572" alt="{E14C352F-3C7B-4095-9D17-6E52E5D77EBF}" src="https://github.com/user-attachments/assets/5973b23b-ceb3-4e56-b8cb-f841eecea98c" />
+
+
+Here is a Program Under the Bahirdar University
+
+
+<img width="1364" height="576" alt="{5DE6303A-8F4F-4516-896E-7DB729987972}" src="https://github.com/user-attachments/assets/5e9050e2-7dbe-42ee-96d2-14e5006dc1f2" />
+
+
+Our Faculty Director
+
+<img width="1343" height="605" alt="{64205AF7-11D1-4383-BECC-CDA9C9F3CCC8}" src="https://github.com/user-attachments/assets/98eac29d-5735-42fa-ba7c-9339819e0d12" />
+
+
+Here Is Some Gallary  Memories  in  Campus 
+
+
+<img width="1357" height="595" alt="{673BAAAF-6B2B-40C8-AD5D-5764077C116E}" src="https://github.com/user-attachments/assets/7066ad63-181c-46fb-ae69-f34aa89fbfe8" />
+
+Here Is contact page View 
+
+
+<img width="1292" height="588" alt="{99FC8A38-525F-41F6-94AC-42C63ED538B1}" src="https://github.com/user-attachments/assets/6ee7c322-d193-48bb-bb60-d416578bad16" />
+
+
+Footer View  
+
+
+<img width="1329" height="585" alt="{82BB184C-244B-4975-ABB7-60DEB4919AFF}" src="https://github.com/user-attachments/assets/2e34ec92-46c1-4bc4-8f2b-1d2f4eaac08e" />
+
+
+
+
+
+
+
+
+
+
+
+
+
