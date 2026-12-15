@@ -273,12 +273,9 @@ The goal is to provide a centralized, accessible, and user-friendly digital envi
 
 This project is intended for educational and departmental use. Reuse, modification, and distribution should follow the permissions granted by the project owner and the department.
 
----
 
-<p align="center">
-  <strong>Computer Engineering Department Portal</strong><br>
-  Building a more connected digital academic environment.
-</p>
+
+<h1 text-align:"center";>Some  Screenshots of   Webpages Views </h1>  
 
 
 
