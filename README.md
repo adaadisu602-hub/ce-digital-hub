@@ -292,7 +292,7 @@ This project is intended for educational and departmental use. Reuse, modificati
 <img width="1358" height="593" alt="{438179D8-296A-432A-BC48-44775542B123}" src="https://github.com/user-attachments/assets/88f57b42-5f32-424a-ad0a-89ed1c75bafc" />
 
 
-<h2>Here Is  Login Page </h2>
+<h2>Here Is  authentication  Page </h2>
 
 
 <img width="1330" height="572" alt="{E14C352F-3C7B-4095-9D17-6E52E5D77EBF}" src="https://github.com/user-attachments/assets/5973b23b-ceb3-4e56-b8cb-f841eecea98c" />
